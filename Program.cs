@@ -70,6 +70,7 @@
                 }
                 Console.WriteLine();
             }
+            //Lövéseket kell megcsináni.
         }
     }
 }
