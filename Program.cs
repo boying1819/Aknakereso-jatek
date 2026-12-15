@@ -59,9 +59,9 @@
                 {
                     for (int j = 0; j < oszlopok; j++)
                     {
-                        if (map[i, j] == 2) Console.Write("X ");      // Eltalált akna
-                        else if (map[i, j] == 3) Console.Write("O "); // Mellélövés (üres mező)
-                        else Console.Write(". ");                     // Még nem lőtt mező
+                        if (map[i, j] == 2) Console.Write("X ");      
+                        else if (map[i, j] == 3) Console.Write("O "); 
+                        else Console.Write(". ");                     
                     }
                     Console.WriteLine();
                 }
@@ -140,7 +140,7 @@
                 int y = lovesY - 1;
                 lovesek++;
 
-                Console.Clear(); // Először töröljük a képernyőt, hogy utána látszódjon az eredmény
+                Console.Clear(); 
 
                 if (map[y, x] == 1)
                 {
@@ -155,7 +155,7 @@
                 }
                 else
                 {
-                    map[y, x] = 3; // <-- EZ A LÉNYEG: megjelöli a mellélövést a térképen
+                    map[y, x] = 3; 
                     Console.WriteLine("Üres mező.");
                     bool vanAkna = false;
 
